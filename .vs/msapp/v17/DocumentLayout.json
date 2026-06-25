@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\mvc\\core api\\msapp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76520A06-42FC-4A44-BE4E-000BC91C30AC}|web\\web.csproj|d:\\mvc\\core api\\msapp\\web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76520A06-42FC-4A44-BE4E-000BC91C30AC}|web\\web.csproj|solutionrelative:web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD22881C-12A3-4AA6-B438-977DDE88DDDE}|web_gateway\\web_gateway.csproj|d:\\mvc\\core api\\msapp\\web_gateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD22881C-12A3-4AA6-B438-977DDE88DDDE}|web_gateway\\web_gateway.csproj|solutionrelative:web_gateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "D:\\mvc\\core api\\msapp\\web_gateway\\ocelot.json",
+              "RelativeDocumentMoniker": "web_gateway\\ocelot.json",
+              "ToolTip": "D:\\mvc\\core api\\msapp\\web_gateway\\ocelot.json",
+              "RelativeToolTip": "web_gateway\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T14:51:53.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\mvc\\core api\\msapp\\web\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "web\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\mvc\\core api\\msapp\\web\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "web\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAwwGsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T14:39:39.866Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

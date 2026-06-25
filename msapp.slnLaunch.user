@@ -1,0 +1,53 @@
+[
+  {
+    "Name": "apis",
+    "Projects": [
+      {
+        "Path": "product_api\\product_api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "order_api\\order_api.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "api_all",
+    "Projects": [
+      {
+        "Path": "product_api\\product_api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "order_api\\order_api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "web_gateway\\web_gateway.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "All",
+    "Projects": [
+      {
+        "Path": "product_api\\product_api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "order_api\\order_api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "web_gateway\\web_gateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "web\\web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
